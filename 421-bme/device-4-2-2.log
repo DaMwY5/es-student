@@ -1,0 +1,49 @@
+режим: ПРОГРАММНАЯ МОДЕЛЬ
+источник: штатный скрипт курса, код команд C и модели периферии
+Pico и BME280 физически не подключались. Время и показания модельные.
+задание: 4.2.2
+проект: 421-bme
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: MODEL
+начало: виртуальное время 0
+   0.000 --> bme_init 0x76
+   0.004 <-- bme_init 0x76
+   0.004 <-- BME280_OK
+   0.004 --> write_reg 0xE0 0xB6
+   0.005 <-- write_reg 0xE0 0xB6
+   0.005 <-- BME280_OK
+   0.005 --> read_regs 0xF3 1
+   0.006 <-- read_regs 0xF3 1
+   0.006 <-- BME280_OK 0x01
+   0.006 --> read_regs 0xF3 1
+   0.007 <-- read_regs 0xF3 1
+   0.007 <-- BME280_OK 0x01
+   0.007 --> read_regs 0xF3 1
+   0.008 <-- read_regs 0xF3 1
+   0.008 <-- BME280_OK 0x00
+   0.008 --> write_reg 0xF2 0x01
+   0.009 <-- write_reg 0xF2 0x01
+   0.009 <-- BME280_OK
+   0.009 --> write_reg 0xF4 0x25
+   0.010 <-- write_reg 0xF4 0x25
+   0.010 <-- BME280_OK
+   0.030 --> read_regs 0xF4 1
+   0.031 <-- read_regs 0xF4 1
+   0.031 <-- BME280_OK 0x24
+   0.031 --> read_regs 0xF7 8
+   0.032 <-- read_regs 0xF7 8
+   0.032 <-- BME280_OK 0x65 0x5A 0xC0 0x7E 0xED 0x00 0x61 0xA8
+   0.032 --> read_regs 0xF7 8
+   0.033 <-- read_regs 0xF7 8
+   0.033 <-- BME280_OK 0x65 0x5A 0xC0 0x7E 0xED 0x00 0x61 0xA8
+   0.033 --> bme_raw
+   0.034 <-- bme_raw
+   0.034 <-- BME280_BAD_ARGUMENT
+   0.034 --> bme_init 0x76
+   0.038 <-- bme_init 0x76
+   0.038 <-- BME280_OK
+   0.038 --> bme_raw
+   0.048 <-- bme_raw
+   0.048 <-- BME280_OK 519888 415148 25000
+   0.048 Проверка 4.2.2 пройдена

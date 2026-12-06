@@ -1,0 +1,58 @@
+режим: ПРОГРАММНАЯ МОДЕЛЬ
+источник: штатный скрипт курса, код команд C и модели периферии
+Pico и BME280 физически не подключались. Время и показания модельные.
+задание: 4.1.5
+проект: 411-i2c-spi
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: MODEL
+начало: виртуальное время 0
+   0.000 --> help
+   0.001 <-- help
+   0.001 <-- help             list of commands
+   0.001 <-- i2c_read_reg     <address> <register>
+   0.001 <-- i2c_write_reg    <address> <register> <value>
+   0.001 <-- spi_read         <cs> <command> [pause_us]
+   0.001 <-- spi_write        <cs> <command> <value>
+   0.001 --> spi_read 0x01 0x8a
+   0.002 <-- spi_read 0x01 0x8a
+   0.002 <-- error: usage spi_read <cs> <command> [pause_us]
+   0.002 --> i2c_read_reg 0x76 0xD0
+   0.003 <-- i2c_read_reg 0x76 0xD0
+   0.003 <-- i2c: addr 0x76 reg 0xD0 value 0x60
+   0.003 --> i2c_read_reg 0x43 0x01
+   0.004 <-- i2c_read_reg 0x43 0x01
+   0.004 <-- error: i2c transfer
+   0.004 --> spi_write 0x01 0x00 0x65
+   0.005 <-- spi_write 0x01 0x00 0x65
+   0.005 <-- spi: cs 0x01 command 0x00 sent 0x65
+   0.005 --> i2c_read_reg 0x42 0x01
+   0.006 <-- i2c_read_reg 0x42 0x01
+   0.006 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.006 --> i2c_write_reg 0x42 0x01 0x00
+   0.007 <-- i2c_write_reg 0x42 0x01 0x00
+   0.007 <-- i2c: addr 0x42 reg 0x01 sent 0x00
+   0.007 --> spi_read 0x01 0x81 0x64
+   0.008 <-- spi_read 0x01 0x81 0x64
+   0.008 <-- spi: cs 0x01 command 0x81 value 0x00
+   0.008 --> i2c_write_reg 0x42 0x00 0x65
+   0.009 <-- i2c_write_reg 0x42 0x00 0x65
+   0.009 <-- i2c: addr 0x42 reg 0x00 sent 0x65
+   0.009 --> spi_read 0x01 0x81 0x64
+   0.010 <-- spi_read 0x01 0x81 0x64
+   0.010 <-- spi: cs 0x01 command 0x81 value 0x01
+   0.010 --> spi_write 0x01 0x01 0x02
+   0.011 <-- spi_write 0x01 0x01 0x02
+   0.011 <-- spi: cs 0x01 command 0x01 sent 0x02
+   0.011 --> i2c_read_reg 0x42 0x01
+   0.012 <-- i2c_read_reg 0x42 0x01
+   0.012 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.012 --> i2c_read_reg 0x42 0x00
+   0.013 <-- i2c_read_reg 0x42 0x00
+   0.013 <-- i2c: addr 0x42 reg 0x00 value 0xFF
+   0.013 --> spi_write 0x01 0x00 0x64
+   0.014 <-- spi_write 0x01 0x00 0x64
+   0.014 <-- spi: cs 0x01 command 0x00 sent 0x64
+   0.014 --> i2c_read_reg 0x42 0x01
+   0.015 <-- i2c_read_reg 0x42 0x01
+   0.015 <-- i2c: addr 0x42 reg 0x01 value 0x00

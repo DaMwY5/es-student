@@ -2,6 +2,11 @@
 
 Практические работы курса «Встраиваемые системы».
 
+Занятия 4.1–4.2 — [`411-i2c-spi`](411-i2c-spi) для обмена по I²C и SPI и
+[`421-bme`](421-bme) с драйвером BME280, разовыми измерениями и телеметрией.
+Логи получены в программной модели. Воспроизведение
+`python tools/test_lesson4.py --generate-model`.
+
 Занятие 3.3 — [`331-uart`](331-uart), фронты RC-цепи, петля UART, допуск
 скорости и чётность, приём по прерыванию и осциллограмма. Логи и график
 получены в программной модели. Воспроизведение:
@@ -132,3 +137,21 @@ SDK USB, GPIO, часы и идентификаторы заменены: сер
 [![3.3.4 Приём блока](https://github.com/DaMwY5/es-student/actions/workflows/check-3-3-4.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-3-3-4.yml)
 
 [![3.3.5 Осциллограмма линии UART](https://github.com/DaMwY5/es-student/actions/workflows/check-3-3-5.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-3-3-5.yml)
+
+[![4.1.1 Ведущий I²C](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-1.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-1.yml)
+
+[![4.1.2 Ведущий SPI](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-2.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-2.yml)
+
+[![4.1.3 Ведомое устройство на втором ядре](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-3.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-3.yml)
+
+[![4.1.4 Доступ к ведомому устройству по I²C](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-4.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-4.yml)
+
+[![4.1.5 Доступ к ведомому устройству по SPI](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-5.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-1-5.yml)
+
+[![4.2.1 Инициализация драйвера BME280](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-1.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-1.yml)
+
+[![4.2.2 Однократное измерение BME280](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-2.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-2.yml)
+
+[![4.2.3 Измерения BME280 в физических величинах](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-3.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-3.yml)
+
+[![4.2.4 Телеметрия BME280](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-4.yml/badge.svg)](https://github.com/DaMwY5/es-student/actions/workflows/check-4-2-4.yml)

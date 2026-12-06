@@ -1,0 +1,20 @@
+режим: ПРОГРАММНАЯ МОДЕЛЬ
+источник: штатный скрипт курса, код команд C и модели периферии
+Pico и BME280 физически не подключались. Время и показания модельные.
+задание: 4.1.2
+режим SPI: BME280
+проект: 411-i2c-spi
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: MODEL
+начало: виртуальное время 0
+   0.000 --> help
+   0.001 <-- help
+   0.001 <-- help             list of commands
+   0.001 <-- i2c_read_reg     <address> <register>
+   0.001 <-- i2c_write_reg    <address> <register> <value>
+   0.001 <-- spi_read         <cs> <command> [pause_us]
+   0.001 <-- spi_write        <cs> <command> <value>
+   0.001 --> spi_read 0x00 0xD0
+   0.002 <-- spi_read 0x00 0xD0
+   0.002 <-- spi: cs 0x00 command 0xD0 value 0x60
